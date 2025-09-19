@@ -1,0 +1,10 @@
+INFO 2024-09-01 10:00:01 Connection established
+ERROR 2024-09-01 10:01:22 Timeout while reading socket
+INFO 2024-09-01 10:01:30 Data received
+WARNING 2024-09-01 10:02:05 Low memory
+ERROR 2024-09-01 10:02:45 Disk full
+INFO 2024-09-01 10:03:10 Cleanup started
+INFO 2024-09-01 10:03:20 Cleanup finished
+ERROR 2024-09-01 10:04:00 Permission denied
+WARNING 2024-09-01 10:04:30 CPU temperature high
+INFO 2024-09-01 10:05:00 Heartbeat ok

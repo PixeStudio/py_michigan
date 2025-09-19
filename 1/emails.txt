@@ -1,0 +1,5 @@
+From anna@example.com Mon Jan 1 10:00:00 2024
+From bartek@uni.edu Tue Jan 2 11:30:00 2024
+From carla@work.net Wed Jan 3 12:15:00 2024
+From anna@example.com Thu Jan 4 09:45:00 2024
+From dfigura@company.org Fri Jan 5 08:20:00 2024

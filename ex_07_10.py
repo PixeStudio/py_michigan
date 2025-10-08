@@ -1,4 +1,7 @@
 import socket
+import urllib.request
+from bs4 import BeautifulSoup
+
 mysock = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
 mysock.connect(('data.pr4e.org', 80))
 
@@ -12,3 +15,15 @@ while True:
     print(data.decode(), end='')
 
 mysock.close()
+
+#URLLIB
+url = input('Enter URL: ') or 'http://data.pr4e.org/page1.htm'
+resp = urllib.request.urlopen(url)
+html = resp.read()
+print('Bytes:', html)
+soup = BeautifulSoup(html, 'html.parser')
+print('Beatiful Soup: ', soup)
+links = soup.find_all('a')
+print('Count: ', len(links))
+for a in links:
+    print(a.get('href'), '->', a.get_text(strip=True))
